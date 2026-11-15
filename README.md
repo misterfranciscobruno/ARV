@@ -15,3 +15,8 @@ Contrato(1ª Coleção): 0x348773e31ce128f4f13c5e45714d7f5ae4eb7b2a.
 # GOVERNANÇA
 Critérios de governança serão decididos por votação.
 Cada unidade do Token ERC-1155(NFT) dá direito a 1 voto na tomada de decisões em ARV.
+
+
+#OPENSEA
+
+https://opensea.io/arvgreen
